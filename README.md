@@ -1,21 +1,24 @@
 # Sourabh Bindal
 
-I build software across the stack, from event-driven billing services to product websites and AI agents. I’m a software engineer at Amdocs.
+**Software Engineer @ Amdocs** · Backend systems, web apps & AI agents
 
 ## Featured project · MokshaSetu
 
-**Moonshot Avishkar 2026 · internal team project**
+![Moonshot Avishkar 2026](https://img.shields.io/badge/Moonshot_Avishkar-2026-047857?style=flat-square)
 
-MokshaSetu explores how Indian families can plan a digital legacy and how nominees can find and claim what was left to them. The Android prototype walks through both journeys using simulated identity verification and asset discovery.
+**An internal team prototype for digital legacy planning and nominee claims in India.**
 
-I worked on the companion website, where I refined the visuals and explained how nominations, verification, and will planning fit together. One design detail I worked on was how to explain recording the location of a signed will. The site is built with Next.js, TypeScript, and Tailwind CSS. I also contributed improvements and bug fixes to the Android prototype.
+- **Website** · Refined the visuals and explained nominations, verification, and where to record the location of a signed will.
+- **Android prototype** · Contributed improvements and bug fixes to the app’s simulated planning and claims flows. [Merged PR](https://github.com/KumarRishaABH/MokshaSetu/pull/3)
 
-[Live website](https://mokshasetu-website.vercel.app) · [Website source](https://github.com/bindalsourabh1/mokshaSetuWebsite) · [Android prototype](https://github.com/KumarRishaABH/MokshaSetu) · [Merged app PR](https://github.com/KumarRishaABH/MokshaSetu/pull/3)
+[Live site ↗](https://mokshasetu-website.vercel.app) · [Website source](https://github.com/bindalsourabh1/mokshaSetuWebsite) · [Android source](https://github.com/KumarRishaABH/MokshaSetu)
 
 ## What I build
 
-- **Backend systems** · Java, Spring Boot, and Kafka for real-time billing. I’ve worked on making failed jobs safe to reprocess and preventing duplicate charges.
-- **Web apps** · React, Next.js, and TypeScript for product sites and workflows, including an employee leave management app backed by Rails and PostgreSQL.
-- **AI tools** · Python, MCP, and Google ADK for tool-using agents. I’ve built workflows for defect triage and Jira sprint reporting, and a multi-agent stock research tool that combines market data with news analysis. [Stock agent demo](https://www.loom.com/share/24e7fba626d54b2d93e7ee57b6719da3)
+| Focus | Work & tools |
+| --- | --- |
+| ![Backend](https://img.shields.io/badge/Backend-1D4ED8?style=flat-square) | Real-time billing, safe retries, and duplicate-charge prevention · Java, Spring Boot, Kafka |
+| ![Web](https://img.shields.io/badge/Web-047857?style=flat-square) | Product sites and workflow apps · React, Next.js, TypeScript, Tailwind CSS |
+| ![AI agents](https://img.shields.io/badge/AI_agents-6D28D9?style=flat-square) | Defect triage, sprint reporting, and [stock research](https://www.loom.com/share/24e7fba626d54b2d93e7ee57b6719da3) · Python, MCP, Google ADK |
 
 [LinkedIn](https://www.linkedin.com/in/sourabhbindal/) · [Email](mailto:sourabhbindal1234@gmail.com) · [LeetCode](https://leetcode.com/u/bindalsourabh1/)
