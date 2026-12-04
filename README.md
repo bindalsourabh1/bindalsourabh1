@@ -13,6 +13,12 @@
 
 [Live site ↗](https://mokshasetu-website.vercel.app) · [Website source](https://github.com/bindalsourabh1/mokshaSetuWebsite) · [Android source](https://github.com/KumarRishaABH/MokshaSetu)
 
+## Recent project · Spend Analyzer
+
+I built an Android app that uses bank and UPI transaction SMS to help me understand my day-to-day spending. It shows monthly totals and category breakdowns, all on-device.
+
+[Source code](https://github.com/bindalsourabh1/spend-analyzer)
+
 ## What I build
 
 | Focus | Work & tools |
